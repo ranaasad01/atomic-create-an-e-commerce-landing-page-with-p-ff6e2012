@@ -1,0 +1,153 @@
+export type Product = {
+  id: number;
+  name: string;
+  category: string;
+  price: number;
+  originalPrice?: number;
+  rating: number;
+  reviewCount: number;
+  image: string;
+  badge?: "sale" | "featured" | "new";
+  description: string;
+};
+
+export const categories = ["All", "Electronics", "Clothing", "Home", "Sports", "Beauty"];
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: "Wireless Noise-Cancelling Headphones",
+    category: "Electronics",
+    price: 79.99,
+    originalPrice: 129.99,
+    rating: 4.8,
+    reviewCount: 2341,
+    image: "https://m.media-amazon.com/images/I/71YM2N5whtL.jpg",
+    badge: "sale",
+    description: "Premium sound with active noise cancellation and 30-hour battery life.",
+  },
+  {
+    id: 2,
+    name: "Minimalist Leather Watch",
+    category: "Clothing",
+    price: 149.00,
+    rating: 4.6,
+    reviewCount: 876,
+    image: "https://fossil.scene7.com/is/image/FossilPartners/FS5304_9L?$sfcc_lifestyle_medium_watches$",
+    badge: "featured",
+    description: "Slim profile, genuine leather strap, sapphire crystal glass.",
+  },
+  {
+    id: 3,
+    name: "Smart Fitness Tracker",
+    category: "Sports",
+    price: 59.99,
+    originalPrice: 89.99,
+    rating: 4.5,
+    reviewCount: 1543,
+    image: "https://m.media-amazon.com/images/I/61RADUe94LL.jpg",
+    badge: "sale",
+    description: "Track steps, heart rate, sleep, and more with a 7-day battery.",
+  },
+  {
+    id: 4,
+    name: "Ceramic Pour-Over Coffee Set",
+    category: "Home",
+    price: 44.99,
+    rating: 4.9,
+    reviewCount: 612,
+    image: "https://m.media-amazon.com/images/I/7159+ELcEOL._AC_UF894,1000_QL80_.jpg",
+    badge: "new",
+    description: "Handcrafted ceramic dripper and carafe for the perfect morning brew.",
+  },
+  {
+    id: 5,
+    name: "Ultra-Slim Laptop Stand",
+    category: "Electronics",
+    price: 34.99,
+    rating: 4.7,
+    reviewCount: 3201,
+    image: "https://m.media-amazon.com/images/I/61zXuhUdjwL.jpg",
+    badge: "featured",
+    description: "Adjustable aluminum stand compatible with all laptops up to 17 inches.",
+  },
+  {
+    id: 6,
+    name: "Organic Cotton Hoodie",
+    category: "Clothing",
+    price: 68.00,
+    originalPrice: 95.00,
+    rating: 4.4,
+    reviewCount: 489,
+    image: "http://bhumiorganic.com/cdn/shop/files/Men_sHoodieCharcoalMelangeFront.jpg?v=1775111312",
+    badge: "sale",
+    description: "Sustainably sourced, ultra-soft fleece lining, relaxed fit.",
+  },
+  {
+    id: 7,
+    name: "Portable Bluetooth Speaker",
+    category: "Electronics",
+    price: 49.99,
+    rating: 4.6,
+    reviewCount: 1872,
+    image: "https://cdn.thewirecutter.com/wp-content/media/2024/11/portablebluetoothspeakers-2048px-9130.jpg?width=2048&quality=60&crop=2048:1365&auto=webp",
+    description: "360° sound, waterproof IPX7, 12-hour playtime.",
+  },
+  {
+    id: 8,
+    name: "Yoga Mat Premium",
+    category: "Sports",
+    price: 39.99,
+    rating: 4.8,
+    reviewCount: 2104,
+    image: "https://cdn.thewirecutter.com/wp-content/media/2024/07/yoga-mat-2048px-1629-3x2-1.jpg?auto=webp&quality=75&crop=4:3,smart&width=1024",
+    badge: "featured",
+    description: "Non-slip surface, 6mm cushioning, eco-friendly natural rubber.",
+  },
+  {
+    id: 9,
+    name: "Vitamin C Glow Serum",
+    category: "Beauty",
+    price: 28.99,
+    originalPrice: 42.00,
+    rating: 4.7,
+    reviewCount: 3456,
+    image: "https://picsum.photos/seed/a059c228c299/800/600",
+    badge: "sale",
+    description: "Brightening formula with 15% Vitamin C, hyaluronic acid, and niacinamide.",
+  },
+  {
+    id: 10,
+    name: "Scented Soy Candle Set",
+    category: "Home",
+    price: 32.00,
+    rating: 4.5,
+    reviewCount: 741,
+    image: "https://lovery.com/cdn/shop/files/121_fc70862e-d690-4eb5-9bec-9f8ef7ff1fb5.jpg?v=1699415474&width=1946",
+    badge: "new",
+    description: "Set of 3 hand-poured soy candles in calming lavender, cedar, and vanilla.",
+  },
+  {
+    id: 11,
+    name: "Running Shoes Ultralight",
+    category: "Sports",
+    price: 119.99,
+    originalPrice: 159.99,
+    rating: 4.6,
+    reviewCount: 987,
+    image: "https://cdn.runrepeat.com/storage/gallery/buying_guide_primary/64/best-lightweight-running-shoes-001-22300149-main.jpg",
+    badge: "sale",
+    description: "Responsive foam midsole, breathable mesh upper, zero-drop design.",
+  },
+  {
+    id: 12,
+    name: "Retinol Night Cream",
+    category: "Beauty",
+    price: 36.50,
+    rating: 4.8,
+    reviewCount: 2210,
+    image: "https://pics.walgreens.com/prodimg/629250/900.jpg",
+    badge: "featured",
+    description: "Clinically tested retinol formula for firmer, smoother skin overnight.",
+  },
+];
